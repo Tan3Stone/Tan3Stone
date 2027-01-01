@@ -22,6 +22,10 @@
 
 ✍️ **Latest Blogs**
 <!-- BLOG-POST-LIST:START -->
+- [做交互式文章时，容易踩的那些坑](https://tan3stone.github.io/posts/interactive-post-checklist/)
+- [给芯片测试板设计做几个小工具](https://tan3stone.github.io/posts/pcb-design-tools/)
+- [铜皮镜像后，轮廓的方向变了吗？](https://tan3stone.github.io/posts/mirrored-polygons/)
+- [切换编辑器，哪些状态该保留？](https://tan3stone.github.io/posts/editor-state/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
