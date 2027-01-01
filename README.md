@@ -28,6 +28,3 @@
 - [切换编辑器，哪些状态该保留？](https://tan3stone.github.io/posts/editor-state/)
 <!-- BLOG-POST-LIST:END -->
 
----
-
-![Tan3Stone's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tan3Stone&theme=solarized)
